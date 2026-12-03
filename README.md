@@ -1,12 +1,11 @@
-# LLM-Memory-Architecture-LMA-
-name="LLM Memory Architecture (LMA)"
-version="1.0.1"
-language="en"
-    
-A simple persistent memory semantic sintaxis for LLMs. Just upload to your chat interface or agent interface the LMA-Core-Specification-v1.0.1.md and the LMA-Memory-Template-v1.0.1.md. 
-Ask to your LLM to modify the LMA-Memory-Template-v1.0.1.md with your own rules based on the LMA-Core-Specification-v1.0.1.md principles. That's it.
+# LLM-Memory-Architecture-LMA- v1.0.1
 
-<br>
+name="LLM Memory Architecture (LMA)" version="1.0.1" language="en"
+
+A simple persistent memory semantic sintaxis for LLMs. Just upload to your chat interface or agent interface the LMA-Core-Specification-v1.0.1.md and the LMA-Memory-Template-v1.0.1.md. Ask to your LLM to modify the LMA-Memory-Template-v1.0.1.md with your own rules based on the LMA-Core-Specification-v1.0.1.md principles. That's it.
+
+\
+
 
 # LLM Memory Architecture (LMA) Core Specification v1.0.1
 
@@ -48,7 +47,7 @@ An LMA memory document consists of:
 
 Canonical structure:
 
-```text
+```
 <persistent_memory ...>
 
 <protocol>
@@ -72,7 +71,7 @@ Decorative banners, repeated symbols and horizontal separators are non-semantic 
 
 The root element is:
 
-```xml
+```
 <persistent_memory
     name="LLM Memory Architecture (LMA)"
     version="1.0.1"
@@ -112,7 +111,7 @@ Concise references to rule IDs are permitted when the referenced rule exists in 
 
 Every behavioral rule uses the following structure:
 
-```xml
+```
 <rule id="category.rule_name" priority="priority_level">
 Rule instruction.
 </rule>
@@ -120,7 +119,7 @@ Rule instruction.
 
 The following expanded opening tag is semantically equivalent:
 
-```xml
+```
 <rule
 id="category.rule_name"
 priority="priority_level">
@@ -141,13 +140,13 @@ The `id` attribute uniquely identifies a rule.
 
 Syntax:
 
-```text
+```
 category.rule_name
 ```
 
 Example:
 
-```text
+```
 accuracy.no_invention
 ```
 
@@ -166,7 +165,7 @@ It is not a general measure of importance.
 
 LMA v1.0.x defines three levels:
 
-```text
+```
 critical > high > normal
 ```
 
@@ -403,7 +402,7 @@ The recommendation to remain below 4,000 characters is evaluated separately from
 
 LMA uses semantic versioning:
 
-```text
+```
 MAJOR.MINOR.PATCH
 ```
 
@@ -413,13 +412,13 @@ MAJOR.MINOR.PATCH
 
 Current Core Specification version:
 
-```text
+```
 1.0.1
 ```
 
 LMA Core Specification v1.0.1 corresponds directly to LMA Memory Template v1.0.1. It clarifies compact serialization, non-semantic whitespace and decoration, simple category markers, semantic compression safeguards and the recommended sub-4,000-character Template size without introducing incompatible syntax or behavioral semantics.
 
-## 19. Credits 
+## 19. Credits
 
 Author: Eric Fabiani ([@EricFabiani](https://github.com/EricFabiani)).
 
